@@ -1,0 +1,11 @@
+body{
+    text-align:center;
+    font-family:sans-serif;
+}
+
+button{
+    display:block;
+    width:300px;
+    margin:10px auto;
+    padding:10px;
+}
